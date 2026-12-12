@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACEN — Cairo Atelier · Est. in Craft</title>
+  <meta name="description" content="ACEN — Cut with restraint, built to outlast the season. Cairo atelier luxury streetwear, made for Egypt." />
+
+  <!-- Google Fonts Fallback (Marcellus, Archivo, Cormorant Garamond) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Marcellus&display=swap" rel="stylesheet" />
+
+  <!-- ACEN Compiled Utility Styles (Offline Fonts Included) -->
+  <link rel="stylesheet" href="css/tailwind.css" />
+
+  <!-- ACEN Custom Motion, 3D Falcon & Adaptive Carbon/Stone Theme -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <noscript>
+    <style>
+      [data-acen-splash] { display: none !important; }
+      [data-reveal], [data-clip-reveal] { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+    </style>
+  </noscript>
+</head>
+<body class="bg-editorial-stone text-carbon font-archivo antialiased selection:bg-carbon selection:text-editorial-cream">
+  <!-- ================= OBSIDIAN GOLD SPLASH LOADER ================= -->
+  <div aria-hidden="true" data-acen-splash="true" class="fixed inset-0 z-[100]" style="clip-path:inset(0% 0% 0% 0%)">
+    <div data-splash-content="true" class="absolute inset-0 flex flex-col items-center justify-center">
+      <div data-splash-mark="true" class="w-full max-w-[clamp(150px,26vw,250px)]">
+        <div class="relative w-full aspect-square flex items-center justify-center">
+          
+          
+          <img src="assets/logo.svg" alt="ACEN" class="relative select-none w-[78%]" />
+        </div>
+      </div>
+    </div>
+    <div data-splash-meta="true" class="absolute left-6 right-6 md:left-10 md:right-10 bottom-8 flex items-end justify-between text-[11px] font-medium uppercase tracking-[0.22em]">
+      <span>Cairo Atelier</span>
+      <span class="font-marcellus text-5xl md:text-7xl tracking-normal leading-none tabular-nums" data-splash-counter="true">000</span>
+    </div>
+  </div>
+
+  <!-- ================= SCROLL PROGRESS GOLD HAIRLINE ================= -->
+  <div aria-hidden="true" class="fixed top-0 left-0 right-0 h-[2px] z-[90] pointer-events-none">
+    <div data-scroll-progress="true" class="h-full w-full origin-left scale-x-0 bg-editorial-gold"></div>
+  </div>
+
+  <!-- ================= ADAPTIVE LIGHT/DARK STICKY HEADER ================= -->
+  <header data-site-header="true" data-initial-theme="dark" class="acen-nav-dark box-border border-b px-5 sm:px-6 md:px-10 grid grid-cols-[1fr_auto_1fr] items-center">
+    <div class="flex items-center">
+      <button type="button" aria-label="Open navigation menu" class="group flex items-center gap-3 py-2.5 text-xs font-medium uppercase tracking-[0.18em] hover:opacity-75 transition-opacity cursor-pointer">
+        <span class="flex flex-col gap-[5px] w-5 justify-center">
+          <span data-nav-bar="true" class="w-5 h-[2px] block transition-all group-hover:w-3"></span>
+          <span data-nav-bar="true" class="w-5 h-[2px] block"></span>
+          <span data-nav-bar="true" class="w-5 h-[2px] block transition-all group-hover:w-3 group-hover:ml-2"></span>
+        </span>
+        <span class="hidden sm:inline-block text-[11px]">Menu</span>
+      </button>
+    </div>
+    <div class="flex justify-center text-center">
+      <div data-magnetic-brand="true">
+        <a class="font-marcellus text-2xl md:text-[28px] tracking-[0.16em] uppercase select-none hover:opacity-85 transition-opacity inline-flex items-center gap-2.5 px-2" href="index.html">
+          <svg viewBox="120 154 263 196" aria-hidden="true" class="w-7 md:w-8 h-auto fill-current opacity-90"><path d="M259.94,286.53 C260.97,275.95 257.71,267.17 251.59,259.16 C246.09,251.97 241.49,244.2 239.99,235.11 C236.54,214.03 249.94,193.91 271.89,188.15 C279.36,186.19 287.31,185.83 295.08,185.36 C307.34,184.62 319.63,184.39 331.91,183.96 C333.23,183.91 334.54,183.95 335.86,183.95 C336.08,184.38 336.31,184.81 336.53,185.24 C332.98,187.29 329.65,190.01 325.84,191.23 C317.63,193.85 309.2,195.81 300.82,197.83 C296.95,198.76 292.91,199.01 289.02,199.89 C268.45,204.55 256.7,223.6 261.7,244.2 C262.6,247.91 263.85,251.55 265.06,255.18 C268.64,265.95 268.04,276.5 263.46,286.83 C262.89,288.12 261.97,289.24 261.11,290.61 C260.7,289.33 260.32,288.14 259.94,286.53 Z"></path><path d="M244.5,194.43 C245.94,195.55 247.08,196.49 248.39,197.57 C246.12,200.66 243.8,203.46 241.91,206.53 C240.11,209.45 238.77,212.66 236.87,216.45 C229,202.31 215.68,199.92 201.69,197.68 C191.65,196.06 181.93,192.21 172.22,188.93 C169.42,187.99 167.12,185.58 165.45,184.44 C183.28,184.89 201.62,185.08 219.94,185.94 C228.65,186.35 236.89,189.24 244.5,194.43 Z"></path><path d="M326.96,200.48 C339.95,199.15 351.02,193.97 361.1,187.21 C361.53,187.39 361.49,187.36 361.46,187.36 C361.3,187.37 361.03,187.33 361,187.4 C355.55,200.55 343.84,205.43 331.45,208.01 C322.46,209.88 312.94,209.73 303.67,209.61 C293.73,209.47 283.98,209.27 275.2,214.88 C273.45,216 271.76,217.23 270.62,218.01 C272.68,212.1 277.57,207.67 284.08,205.77 C290.56,203.86 297.36,202.8 304.09,202.01 C311.52,201.15 319.04,201.01 326.96,200.48 Z"></path><path d="M178.63,200.93 C189.03,201.63 199.03,201.94 208.94,203.04 C217.77,204.01 225.66,207.35 230.76,215.27 C231.11,215.81 231.16,216.55 231.03,217.65 C220.92,207.87 208.59,209.31 196.43,209.98 C184,210.67 171.84,209.7 160.27,204.52 C152.31,200.96 145.96,195.63 141.4,187.77 C152.8,194.67 164.8,199.8 178.63,200.93 Z"></path><path d="M337.38,210.87 C337.5,211.57 337.6,212.62 337.14,213.02 C330.61,218.62 322.94,221.57 314.43,222.18 C310.79,222.44 307.09,222.44 303.48,222.04 C291.55,220.72 279.67,219.3 269.25,228.95 C270.27,223.14 276.57,216.37 282.85,215.1 C289.11,213.84 295.69,213.16 302.04,213.55 C313.9,214.28 325.61,214.66 337.38,210.87 Z"></path><path d="M232.44,226.25 C231.61,226.46 230.41,227.02 229.98,226.65 C222.2,220.11 213.15,220.41 203.93,221.64 C195.26,222.8 186.57,223.11 178.29,219.98 C173.32,218.1 168.77,215.11 163.6,212.39 C175.54,212.87 186.59,213.43 197.64,213.71 C202.11,213.83 206.61,213.05 211.07,213.25 C220.44,213.65 228,217.39 232.44,226.25 Z"></path><path d="M255.89,277.78 C258.46,288.81 254.7,298.56 251.09,308.16 C247.44,317.88 246.94,327.65 248.47,337.69 C247.86,338.35 247.25,339 246.64,339.65 C246.46,338.49 246.6,337.14 246.05,336.18 C239.94,325.37 239.22,314.14 243.27,302.52 C244.15,300.01 245.44,297.65 246.24,295.13 C248.95,286.67 251.51,278.16 253.04,269.19 C253.9,271.94 254.76,274.69 255.89,277.78 Z"></path><path d="M248.39,264.71 C250.45,274.14 248.36,282.57 244.49,290.7 C239.82,300.5 235.92,310.47 237.17,321.79 C233.26,315.4 231.05,308.46 232.69,301.24 C234.21,294.52 237.03,288.08 239.48,281.6 C241.97,275 244.7,268.49 247.13,262.43 C247.09,262.37 247.7,263.35 248.39,264.71 Z"></path><path d="M357.68,173.89 C362.01,171.07 366.03,168.43 370.05,165.78 C370.39,166.17 370.73,166.55 371.08,166.93 C368.68,170.58 366.65,174.55 363.78,177.78 C360.73,181.22 357.14,184.32 353.32,186.89 C349.64,189.36 345.49,191.29 341.33,192.85 C337.15,194.42 332.7,195.26 328.37,196.42 C328.1,195.88 327.83,195.35 327.57,194.82 C337.5,187.9 347.42,180.98 357.68,173.89 Z"></path><path d="M153.02,178.05 C160.07,183.72 166.81,189.24 173.45,194.69 C165.89,198.84 134.9,182.05 132.14,165.85 C138.82,169.77 145.76,173.82 153.02,178.05 Z"></path><path d="M260.61,184.62 C257.26,187.81 254.16,190.75 251.03,193.72 C247.17,189.91 243.21,186.01 238.84,181.69 C243.11,178.03 247.32,174.41 252.45,170.01 C255.03,172.76 258.7,176.47 262.02,180.46 C262.5,181.04 261.29,183.03 260.61,184.62 Z"></path></svg>
+          <span>ACEN</span>
+        </a>
+      </div>
+    </div>
+    <div class="flex items-center justify-end gap-4 sm:gap-5 md:gap-7 text-xs font-medium uppercase tracking-[0.16em]">
+      <button type="button" data-open-fit-finder="true" class="hidden md:inline-block hover:opacity-70 transition-opacity cursor-pointer">Fit Finder</button>
+      <span data-nav-currency="true" class="hidden sm:inline-block">EGP</span>
+      <a class="hidden sm:inline-block hover:opacity-70 transition-opacity" href="account.html">Account</a>
+      <button type="button" aria-label="Open shopping cart (0 items)" class="hover:opacity-70 transition-opacity font-semibold cursor-pointer py-2">Cart (0)</button>
+    </div>
+  </header>
+  <main>
+    <!-- ================= CHAPTER 00: CAPRICORN-STYLE PINNED TWO-STAGE HERO ================= -->
+    <section data-pinned-hero="true" data-theme="dark" class="acen-hero-track select-none">
+      <div class="acen-hero-sticky px-6 md:px-12">
+        <!-- Top Atelier Spec Meta -->
+        <div class="w-full max-w-[1440px] mx-auto md:absolute md:top-24 md:left-12 md:right-12 md:w-auto flex items-center justify-between text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#C9B9A3]/80 z-10">
+          <div class="flex items-center gap-3">
+            <span class="text-[#E6C78B] font-semibold">00</span>
+            <span class="w-8 h-px bg-[#C79C52]/50"></span>
+            <span>Cairo Atelier</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#C79C52]"></span>
+            <span>Drop 01 · The Sovereign</span>
+          </div>
+        </div>
+
+        <!-- Stage 1: Unified Monolithic ACEN Wordmark + 3D Metallic Light-Sheen Falcon Centerpiece -->
+        <div class="relative z-10 w-full max-w-[1320px] mx-auto flex flex-col items-center justify-center gap-6 my-auto text-center">
+          <div data-hero-emblem="true" class="will-change-transform">
+            <div data-falcon-3d="true" class="acen-falcon-stage w-[220px] sm:w-[290px] md:w-[360px] aspect-[263/196] mx-auto select-none">
+  <div class="acen-falcon-gimbal w-full h-full flex items-center justify-center">
+    <div class="acen-falcon-aura" aria-hidden="true"></div>
+    <div class="acen-falcon-ring" aria-hidden="true"></div>
+    <svg viewBox="120 154 263 196" aria-hidden="true" class="acen-falcon-svg">
+      <defs>
+        <linearGradient id="hero-falcon-base" x1="128" y1="162" x2="374" y2="342" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#F6F0E6" />
+          <stop offset="38%" stop-color="#DFBF82" />
+          <stop offset="72%" stop-color="#B8893E" />
+          <stop offset="100%" stop-color="#EFE8DC" />
+        </linearGradient>
+        <linearGradient id="hero-falcon-sheen" data-falcon-sheen-grad="true" x1="130" y1="155" x2="275" y2="270" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+          <stop offset="48%" stop-color="#FFF9EC" stop-opacity="0.78" />
+          <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <g fill="url(#hero-falcon-base)"><path d="M259.94,286.53 C260.97,275.95 257.71,267.17 251.59,259.16 C246.09,251.97 241.49,244.2 239.99,235.11 C236.54,214.03 249.94,193.91 271.89,188.15 C279.36,186.19 287.31,185.83 295.08,185.36 C307.34,184.62 319.63,184.39 331.91,183.96 C333.23,183.91 334.54,183.95 335.86,183.95 C336.08,184.38 336.31,184.81 336.53,185.24 C332.98,187.29 329.65,190.01 325.84,191.23 C317.63,193.85 309.2,195.81 300.82,197.83 C296.95,198.76 292.91,199.01 289.02,199.89 C268.45,204.55 256.7,223.6 261.7,244.2 C262.6,247.91 263.85,251.55 265.06,255.18 C268.64,265.95 268.04,276.5 263.46,286.83 C262.89,288.12 261.97,289.24 261.11,290.61 C260.7,289.33 260.32,288.14 259.94,286.53 Z"></path><path d="M244.5,194.43 C245.94,195.55 247.08,196.49 248.39,197.57 C246.12,200.66 243.8,203.46 241.91,206.53 C240.11,209.45 238.77,212.66 236.87,216.45 C229,202.31 215.68,199.92 201.69,197.68 C191.65,196.06 181.93,192.21 172.22,188.93 C169.42,187.99 167.12,185.58 165.45,184.44 C183.28,184.89 201.62,185.08 219.94,185.94 C228.65,186.35 236.89,189.24 244.5,194.43 Z"></path><path d="M326.96,200.48 C339.95,199.15 351.02,193.97 361.1,187.21 C361.53,187.39 361.49,187.36 361.46,187.36 C361.3,187.37 361.03,187.33 361,187.4 C355.55,200.55 343.84,205.43 331.45,208.01 C322.46,209.88 312.94,209.73 303.67,209.61 C293.73,209.47 283.98,209.27 275.2,214.88 C273.45,216 271.76,217.23 270.62,218.01 C272.68,212.1 277.57,207.67 284.08,205.77 C290.56,203.86 297.36,202.8 304.09,202.01 C311.52,201.15 319.04,201.01 326.96,200.48 Z"></path><path d="M178.63,200.93 C189.03,201.63 199.03,201.94 208.94,203.04 C217.77,204.01 225.66,207.35 230.76,215.27 C231.11,215.81 231.16,216.55 231.03,217.65 C220.92,207.87 208.59,209.31 196.43,209.98 C184,210.67 171.84,209.7 160.27,204.52 C152.31,200.96 145.96,195.63 141.4,187.77 C152.8,194.67 164.8,199.8 178.63,200.93 Z"></path><path d="M337.38,210.87 C337.5,211.57 337.6,212.62 337.14,213.02 C330.61,218.62 322.94,221.57 314.43,222.18 C310.79,222.44 307.09,222.44 303.48,222.04 C291.55,220.72 279.67,219.3 269.25,228.95 C270.27,223.14 276.57,216.37 282.85,215.1 C289.11,213.84 295.69,213.16 302.04,213.55 C313.9,214.28 325.61,214.66 337.38,210.87 Z"></path><path d="M232.44,226.25 C231.61,226.46 230.41,227.02 229.98,226.65 C222.2,220.11 213.15,220.41 203.93,221.64 C195.26,222.8 186.57,223.11 178.29,219.98 C173.32,218.1 168.77,215.11 163.6,212.39 C175.54,212.87 186.59,213.43 197.64,213.71 C202.11,213.83 206.61,213.05 211.07,213.25 C220.44,213.65 228,217.39 232.44,226.25 Z"></path><path d="M255.89,277.78 C258.46,288.81 254.7,298.56 251.09,308.16 C247.44,317.88 246.94,327.65 248.47,337.69 C247.86,338.35 247.25,339 246.64,339.65 C246.46,338.49 246.6,337.14 246.05,336.18 C239.94,325.37 239.22,314.14 243.27,302.52 C244.15,300.01 245.44,297.65 246.24,295.13 C248.95,286.67 251.51,278.16 253.04,269.19 C253.9,271.94 254.76,274.69 255.89,277.78 Z"></path><path d="M248.39,264.71 C250.45,274.14 248.36,282.57 244.49,290.7 C239.82,300.5 235.92,310.47 237.17,321.79 C233.26,315.4 231.05,308.46 232.69,301.24 C234.21,294.52 237.03,288.08 239.48,281.6 C241.97,275 244.7,268.49 247.13,262.43 C247.09,262.37 247.7,263.35 248.39,264.71 Z"></path><path d="M357.68,173.89 C362.01,171.07 366.03,168.43 370.05,165.78 C370.39,166.17 370.73,166.55 371.08,166.93 C368.68,170.58 366.65,174.55 363.78,177.78 C360.73,181.22 357.14,184.32 353.32,186.89 C349.64,189.36 345.49,191.29 341.33,192.85 C337.15,194.42 332.7,195.26 328.37,196.42 C328.1,195.88 327.83,195.35 327.57,194.82 C337.5,187.9 347.42,180.98 357.68,173.89 Z"></path><path d="M153.02,178.05 C160.07,183.72 166.81,189.24 173.45,194.69 C165.89,198.84 134.9,182.05 132.14,165.85 C138.82,169.77 145.76,173.82 153.02,178.05 Z"></path><path d="M260.61,184.62 C257.26,187.81 254.16,190.75 251.03,193.72 C247.17,189.91 243.21,186.01 238.84,181.69 C243.11,178.03 247.32,174.41 252.45,170.01 C255.03,172.76 258.7,176.47 262.02,180.46 C262.5,181.04 261.29,183.03 260.61,184.62 Z"></path></g>
+      <g fill="url(#hero-falcon-sheen)" style="mix-blend-mode:screen"><path d="M259.94,286.53 C260.97,275.95 257.71,267.17 251.59,259.16 C246.09,251.97 241.49,244.2 239.99,235.11 C236.54,214.03 249.94,193.91 271.89,188.15 C279.36,186.19 287.31,185.83 295.08,185.36 C307.34,184.62 319.63,184.39 331.91,183.96 C333.23,183.91 334.54,183.95 335.86,183.95 C336.08,184.38 336.31,184.81 336.53,185.24 C332.98,187.29 329.65,190.01 325.84,191.23 C317.63,193.85 309.2,195.81 300.82,197.83 C296.95,198.76 292.91,199.01 289.02,199.89 C268.45,204.55 256.7,223.6 261.7,244.2 C262.6,247.91 263.85,251.55 265.06,255.18 C268.64,265.95 268.04,276.5 263.46,286.83 C262.89,288.12 261.97,289.24 261.11,290.61 C260.7,289.33 260.32,288.14 259.94,286.53 Z"></path><path d="M244.5,194.43 C245.94,195.55 247.08,196.49 248.39,197.57 C246.12,200.66 243.8,203.46 241.91,206.53 C240.11,209.45 238.77,212.66 236.87,216.45 C229,202.31 215.68,199.92 201.69,197.68 C191.65,196.06 181.93,192.21 172.22,188.93 C169.42,187.99 167.12,185.58 165.45,184.44 C183.28,184.89 201.62,185.08 219.94,185.94 C228.65,186.35 236.89,189.24 244.5,194.43 Z"></path><path d="M326.96,200.48 C339.95,199.15 351.02,193.97 361.1,187.21 C361.53,187.39 361.49,187.36 361.46,187.36 C361.3,187.37 361.03,187.33 361,187.4 C355.55,200.55 343.84,205.43 331.45,208.01 C322.46,209.88 312.94,209.73 303.67,209.61 C293.73,209.47 283.98,209.27 275.2,214.88 C273.45,216 271.76,217.23 270.62,218.01 C272.68,212.1 277.57,207.67 284.08,205.77 C290.56,203.86 297.36,202.8 304.09,202.01 C311.52,201.15 319.04,201.01 326.96,200.48 Z"></path><path d="M178.63,200.93 C189.03,201.63 199.03,201.94 208.94,203.04 C217.77,204.01 225.66,207.35 230.76,215.27 C231.11,215.81 231.16,216.55 231.03,217.65 C220.92,207.87 208.59,209.31 196.43,209.98 C184,210.67 171.84,209.7 160.27,204.52 C152.31,200.96 145.96,195.63 141.4,187.77 C152.8,194.67 164.8,199.8 178.63,200.93 Z"></path><path d="M337.38,210.87 C337.5,211.57 337.6,212.62 337.14,213.02 C330.61,218.62 322.94,221.57 314.43,222.18 C310.79,222.44 307.09,222.44 303.48,222.04 C291.55,220.72 279.67,219.3 269.25,228.95 C270.27,223.14 276.57,216.37 282.85,215.1 C289.11,213.84 295.69,213.16 302.04,213.55 C313.9,214.28 325.61,214.66 337.38,210.87 Z"></path><path d="M232.44,226.25 C231.61,226.46 230.41,227.02 229.98,226.65 C222.2,220.11 213.15,220.41 203.93,221.64 C195.26,222.8 186.57,223.11 178.29,219.98 C173.32,218.1 168.77,215.11 163.6,212.39 C175.54,212.87 186.59,213.43 197.64,213.71 C202.11,213.83 206.61,213.05 211.07,213.25 C220.44,213.65 228,217.39 232.44,226.25 Z"></path><path d="M255.89,277.78 C258.46,288.81 254.7,298.56 251.09,308.16 C247.44,317.88 246.94,327.65 248.47,337.69 C247.86,338.35 247.25,339 246.64,339.65 C246.46,338.49 246.6,337.14 246.05,336.18 C239.94,325.37 239.22,314.14 243.27,302.52 C244.15,300.01 245.44,297.65 246.24,295.13 C248.95,286.67 251.51,278.16 253.04,269.19 C253.9,271.94 254.76,274.69 255.89,277.78 Z"></path><path d="M248.39,264.71 C250.45,274.14 248.36,282.57 244.49,290.7 C239.82,300.5 235.92,310.47 237.17,321.79 C233.26,315.4 231.05,308.46 232.69,301.24 C234.21,294.52 237.03,288.08 239.48,281.6 C241.97,275 244.7,268.49 247.13,262.43 C247.09,262.37 247.7,263.35 248.39,264.71 Z"></path><path d="M357.68,173.89 C362.01,171.07 366.03,168.43 370.05,165.78 C370.39,166.17 370.73,166.55 371.08,166.93 C368.68,170.58 366.65,174.55 363.78,177.78 C360.73,181.22 357.14,184.32 353.32,186.89 C349.64,189.36 345.49,191.29 341.33,192.85 C337.15,194.42 332.7,195.26 328.37,196.42 C328.1,195.88 327.83,195.35 327.57,194.82 C337.5,187.9 347.42,180.98 357.68,173.89 Z"></path><path d="M153.02,178.05 C160.07,183.72 166.81,189.24 173.45,194.69 C165.89,198.84 134.9,182.05 132.14,165.85 C138.82,169.77 145.76,173.82 153.02,178.05 Z"></path><path d="M260.61,184.62 C257.26,187.81 254.16,190.75 251.03,193.72 C247.17,189.91 243.21,186.01 238.84,181.69 C243.11,178.03 247.32,174.41 252.45,170.01 C255.03,172.76 258.7,176.47 262.02,180.46 C262.5,181.04 261.29,183.03 260.61,184.62 Z"></path></g>
+    </svg>
+  </div>
+</div>
+          </div>
+          </div>
+          <h1 data-hero-title="true" class="font-marcellus text-[clamp(3.5rem,8vw,7.5rem)] tracking-[0.32em] text-[#F0EAE3] leading-none will-change-transform">ACEN</h1>
+        </div>
+        
+        <!-- Stage 2: Masked Architectural Headline Rise & Dual CTAs -->
+        <div class="relative z-20 md:absolute md:inset-x-0 md:bottom-14 flex flex-col items-center text-center px-4">
+          <h1 class="font-marcellus uppercase tracking-[0.06em] text-4xl sm:text-6xl md:text-[74px] leading-[1.02] text-[#F0EAE3] max-w-4xl">
+            <span class="block overflow-hidden py-0.5">
+              <span data-hero-headline-line="true" class="block will-change-transform">A Ground</span>
+            </span>
+            <span class="block overflow-hidden py-0.5">
+              <span data-hero-headline-line="true" class="block text-[#E6C78B] will-change-transform">To Stand On</span>
+            </span>
+          </h1>
+          <p data-hero-sub="true" class="mt-3 md:mt-4 max-w-lg text-xs sm:text-sm uppercase tracking-[0.18em] text-[#D8D3CB]/80 leading-relaxed will-change-transform">
+            Engineering restraint &amp; heavyweight Cairo craftsmanship — built to outlast the season.
+          </p>
+          <div data-hero-ctas="true" class="mt-6 flex flex-wrap items-center justify-center gap-3.5 will-change-transform">
+            <button type="button" data-scroll-to="products" class="px-9 md:px-12 py-4 bg-[#F0EAE3] text-[#14110F] text-xs font-bold tracking-[0.2em] uppercase hover:bg-[#E6C78B] transition-colors cursor-pointer">
+              Explore Drop 01
+            </button>
+            <button type="button" data-scroll-to="layers" class="px-8 md:px-10 py-4 border border-[#F0EAE3]/35 text-[#F0EAE3] text-xs font-bold tracking-[0.2em] uppercase hover:border-[#E6C78B] hover:text-[#E6C78B] transition-colors cursor-pointer">
+              The Layers
+            </button>
+          </div>
+        </div>
+
+        <!-- Scroll Choreography Cue (Desktop) -->
+        <div data-hero-scroll-cue="true" aria-hidden="true" class="hidden md:flex absolute bottom-5 left-12 items-center gap-3 text-[10px] uppercase tracking-[0.24em] text-[#C9B9A3]/70">
+          <span class="w-6 h-px bg-[#C79C52]"></span>
+          <span>Scroll to unveil</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Divider Ribbon -->
+    <div data-theme="dark" class="flex min-h-10 items-center justify-center gap-4 bg-[#1B1815] border-y border-white/10 px-4 py-2 text-[#F0EAE3]">
+      <span aria-hidden="true" class="text-[10px] text-[#C79C52]">✦</span>
+      <p class="text-center font-cormorant text-sm italic tracking-[0.08em] text-[#E6C78B]">Elevating the ordinary · Limited Cairo Atelier Production</p>
+      <span aria-hidden="true" class="text-[10px] text-[#C79C52]">✦</span>
+    </div>
+
+    <!-- ================= CHAPTER 01: CURATED COLLECTIONS (WARM STONE) ================= -->
+    <section id="collections" data-theme="light" class="acen-chapter-stone py-20 md:py-28 px-5 sm:px-6 md:px-10">
+      
+      <div class="relative z-10 max-w-[1440px] mx-auto flex flex-col gap-12">
+        <div data-reveal="true" class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#B9B2A7] pb-6">
+          <div>
+            <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.22em] text-[#5A4F45]">
+              <span>01</span>
+              <span class="w-10 h-px bg-[#5A4F45]/50"></span>
+              <span>Curated Architecture</span>
+            </div>
+            <h2 class="font-marcellus text-4xl md:text-5xl uppercase tracking-[0.04em] text-[#1B1815] mt-2">Collections</h2>
+          </div>
+          <a href="collections/the-sovereign.html" class="text-xs font-bold uppercase tracking-[0.18em] text-[#1B1815] underline underline-offset-4 hover:opacity-70 transition-opacity">
+            Enter The Sovereign →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
+          <!-- Card 1: The Sovereign -->
+          <a href="collections/the-sovereign.html" data-clip-reveal="true" class="group relative h-[420px] md:h-[520px] overflow-hidden bg-[#14110F] text-[#F0EAE3] p-7 flex flex-col justify-between">
+            <img src="assets/images/sovereign-mark-framed.png" alt="The Sovereign Collection" class="absolute inset-0 w-full h-full object-contain p-8 bg-[#F0EAE3] transition-transform duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#14110F] via-[#14110F]/35 to-transparent"></div>
+            <div class="relative z-10 flex items-center justify-between text-[10px] uppercase tracking-[0.22em] text-[#E6C78B]">
+              <span>Drop 01</span>
+              <span>02 Pieces</span>
+            </div>
+            <div class="relative z-10">
+              <h3 class="font-marcellus text-2xl md:text-3xl uppercase tracking-[0.06em]">The Sovereign</h3>
+              <p class="text-xs text-[#D8D3CB]/85 mt-1.5 uppercase tracking-[0.12em]">Signature heavyweight shirting &amp; boxy jersey</p>
+              <span class="inline-block mt-4 px-4 py-2 bg-[#F0EAE3] text-[#14110F] text-[10px] font-bold uppercase tracking-[0.18em] group-hover:bg-[#E6C78B] transition-colors">View Drop</span>
+            </div>
+          </a>
+
+          <!-- Card 2: Tops & Shirting -->
+          <button type="button" data-shop-cat="shirting" data-clip-reveal="true" class="group relative h-[420px] md:h-[520px] overflow-hidden bg-[#1B1815] text-[#F0EAE3] p-7 flex flex-col justify-between text-left cursor-pointer">
+            <img src="assets/images/IMG_2970.jpg" alt="ACEN Shirting &amp; Tops" class="absolute inset-0 w-full h-full object-cover object-top opacity-85 transition-transform duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#14110F] via-[#14110F]/25 to-transparent"></div>
+            <div class="relative z-10 flex items-center justify-between w-full text-[10px] uppercase tracking-[0.22em] text-[#E6C78B]">
+              <span>Silhouette</span>
+              <span>Atelier Cut</span>
+            </div>
+            <div class="relative z-10">
+              <h3 class="font-marcellus text-2xl md:text-3xl uppercase tracking-[0.06em]">Tops &amp; Shirting</h3>
+              <p class="text-xs text-[#D8D3CB]/85 mt-1.5 uppercase tracking-[0.12em]">Toggle hardware &amp; architectural shoulders</p>
+              <span class="inline-block mt-4 px-4 py-2 bg-[#F0EAE3] text-[#14110F] text-[10px] font-bold uppercase tracking-[0.18em] group-hover:bg-[#E6C78B] transition-colors">Filter Pieces</span>
+            </div>
+          </button>
+
+          <!-- Card 3: Editorial Lookbook -->
+          <a href="lookbook.html" data-clip-reveal="true" class="group relative h-[420px] md:h-[520px] overflow-hidden bg-[#14110F] text-[#F0EAE3] p-7 flex flex-col justify-between">
+            <img src="assets/images/IMG_3011edited.jpg" alt="ACEN Cairo Lookbook" class="absolute inset-0 w-full h-full object-cover object-top opacity-85 transition-transform duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#14110F] via-[#14110F]/30 to-transparent"></div>
+            <div class="relative z-10 flex items-center justify-between text-[10px] uppercase tracking-[0.22em] text-[#E6C78B]">
+              <span>Visual Study</span>
+              <span>11 Plates</span>
+            </div>
+            <div class="relative z-10">
+              <h3 class="font-marcellus text-2xl md:text-3xl uppercase tracking-[0.06em]">Drop 01 Lookbook</h3>
+              <p class="text-xs text-[#D8D3CB]/85 mt-1.5 uppercase tracking-[0.12em]">Studio &amp; garment detail study · Cairo</p>
+              <span class="inline-block mt-4 px-4 py-2 bg-[#F0EAE3] text-[#14110F] text-[10px] font-bold uppercase tracking-[0.18em] group-hover:bg-[#E6C78B] transition-colors">Open Lookbook</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHAPTER 02: NEW IN / LIVE STOREFRONT (ATELIER CREAM) ================= -->
+    <section id="products" data-theme="light" class="acen-chapter-cream py-20 md:py-28 px-5 sm:px-6 md:px-10 border-t border-[#B9B2A7]">
+      <div class="max-w-[1440px] mx-auto flex flex-col gap-10">
+        <div data-reveal="true" class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.22em] text-[#5A4F45]">
+              <span>02</span>
+              <span class="w-10 h-px bg-[#5A4F45]/50"></span>
+              <span>Available Now · Egypt Delivery</span>
+            </div>
+            <h2 class="font-marcellus text-4xl md:text-5xl uppercase tracking-[0.04em] text-[#1B1815] mt-2">New In</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="inline-flex border border-[#B9B2A7] p-1 bg-[#F0EAE3]">
+              <button type="button" data-cat-pill="all" class="px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] bg-carbon text-editorial-cream shadow-sm transition-colors cursor-pointer">All</button>
+              <button type="button" data-cat-pill="shirting" class="px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] bg-transparent text-carbon transition-colors cursor-pointer">Shirting</button>
+              <button type="button" data-cat-pill="jersey" class="px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] bg-transparent text-carbon transition-colors cursor-pointer">Jersey</button>
+            </div>
+
+            <select aria-label="Filter by layer" data-filter-layer="true" class="h-9 px-3 border border-[#B9B2A7] bg-[#F0EAE3] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#1B1815] cursor-pointer">
+              <option value="all">All Layers</option>
+              <option value="sovereign">Sovereign Layer</option>
+              <option value="obsidian">Obsidian Structure</option>
+            </select>
+
+            <select aria-label="Sort pieces" data-sort-products="true" class="h-9 px-3 border border-[#B9B2A7] bg-[#F0EAE3] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#1B1815] cursor-pointer">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="title-asc">Name: A – Z</option>
+            </select>
+
+            <span data-product-count="true" class="text-[11px] font-bold uppercase tracking-[0.16em] text-[#5A4F45] ml-1">2 Pieces</span>
+          </div>
+        </div>
+
+        <div data-product-grid="true" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 md:gap-10 max-w-5xl">
+          <!-- Piece 01: Master The Untamed t-shirt -->
+          <article data-product-card="true" data-order="1" data-cat="jersey" data-layer="sovereign" data-price="700" data-title="Master The Untamed t-shirt" data-reveal="true" class="group flex flex-col bg-[#F0EAE3] border border-[#B9B2A7]/70 overflow-hidden">
+            <a href="products/master-the-untamed-t-shirt.html" class="relative block aspect-[4/5] overflow-hidden bg-[#D8D3CB]">
+              <img src="assets/images/IMG_2989.jpg" alt="Master The Untamed t-shirt" class="w-full h-full object-cover object-top transition-opacity duration-500 group-hover:opacity-0" />
+              <img src="assets/images/IMG_3010.jpg" alt="Master The Untamed t-shirt back graphic" class="absolute inset-0 w-full h-full object-cover object-top opacity-0 transition-all duration-700 group-hover:opacity-100 group-hover:scale-105" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#14110F] text-[#E6C78B] text-[10px] font-bold uppercase tracking-[0.16em]">Drop 01 · -22%</span>
+            </a>
+            <div class="p-5 flex flex-col gap-2">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-marcellus text-lg md:text-xl uppercase tracking-[0.04em] text-[#1B1815]">
+                  <a href="products/master-the-untamed-t-shirt.html" class="hover:opacity-70 transition-opacity">Master The Untamed T-Shirt</a>
+                </h3>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-[#5A4F45] shrink-0 pt-1">S / M / L</span>
+              </div>
+              <p class="text-xs text-[#5A4F45] leading-relaxed">Heavyweight combed Egyptian cotton jersey with dropped shoulders and back emblem study.</p>
+              <div class="flex items-center justify-between pt-3 mt-1 border-t border-[#B9B2A7]/60">
+                <p class="flex items-baseline gap-2">
+                  <span class="font-archivo font-bold tabular-nums text-base text-[#1B1815]">EGP 700</span>
+                  <s class="font-archivo tabular-nums text-xs text-[#5A4F45]/75">EGP 900</s>
+                </p>
+                <a href="products/master-the-untamed-t-shirt.html" class="text-[11px] font-bold uppercase tracking-[0.18em] text-[#1B1815] group-hover:translate-x-1 transition-transform">Select Size →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Piece 02: Night conquer shirt -->
+          <article data-product-card="true" data-order="2" data-cat="shirting" data-layer="obsidian" data-price="800" data-title="Night conquer shirt" data-reveal="true" data-delay="90" class="group flex flex-col bg-[#F0EAE3] border border-[#B9B2A7]/70 overflow-hidden">
+            <a href="products/knight-conquer.html" class="relative block aspect-[4/5] overflow-hidden bg-[#D8D3CB]">
+              <img src="assets/images/IMG_2947.jpg" alt="Night conquer shirt" class="w-full h-full object-cover object-top transition-opacity duration-500 group-hover:opacity-0" />
+              <img src="assets/images/IMG_2956.jpg" alt="Night conquer shirt toggle detail" class="absolute inset-0 w-full h-full object-cover object-top opacity-0 transition-all duration-700 group-hover:opacity-100 group-hover:scale-105" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 bg-[#14110F] text-[#E6C78B] text-[10px] font-bold uppercase tracking-[0.16em]">Drop 01 · -33%</span>
+            </a>
+            <div class="p-5 flex flex-col gap-2">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-marcellus text-lg md:text-xl uppercase tracking-[0.04em] text-[#1B1815]">
+                  <a href="products/knight-conquer.html" class="hover:opacity-70 transition-opacity">Night Conquer Shirt</a>
+                </h3>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-[#5A4F45] shrink-0 pt-1">S / M / L</span>
+              </div>
+              <p class="text-xs text-[#5A4F45] leading-relaxed">Obsidian short-sleeve atelier overshirt with custom cord-toggle closures and structured drape.</p>
+              <div class="flex items-center justify-between pt-3 mt-1 border-t border-[#B9B2A7]/60">
+                <p class="flex items-baseline gap-2">
+                  <span class="font-archivo font-bold tabular-nums text-base text-[#1B1815]">EGP 800</span>
+                  <s class="font-archivo tabular-nums text-xs text-[#5A4F45]/75">EGP 1,200</s>
+                </p>
+                <a href="products/knight-conquer.html" class="text-[11px] font-bold uppercase tracking-[0.18em] text-[#1B1815] group-hover:translate-x-1 transition-transform">Select Size →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHAPTER 03: THE LAYERS — CAPRICORN SPEC ARCHITECTURE (DARK CARBON) ================= -->
+    <section id="layers" data-theme="dark" class="acen-chapter-dark py-24 md:py-32 px-5 sm:px-6 md:px-10 border-t border-white/10">
+      <div data-falcon-watermark="true" data-speed="-0.09" aria-hidden="true" class="acen-watermark acen-watermark--dark left-[-7%] top-[14%] w-[340px] md:w-[580px] aspect-[263/196]">
+  <svg viewBox="120 154 263 196" class="w-full h-full fill-current"><path d="M259.94,286.53 C260.97,275.95 257.71,267.17 251.59,259.16 C246.09,251.97 241.49,244.2 239.99,235.11 C236.54,214.03 249.94,193.91 271.89,188.15 C279.36,186.19 287.31,185.83 295.08,185.36 C307.34,184.62 319.63,184.39 331.91,183.96 C333.23,183.91 334.54,183.95 335.86,183.95 C336.08,184.38 336.31,184.81 336.53,185.24 C332.98,187.29 329.65,190.01 325.84,191.23 C317.63,193.85 309.2,195.81 300.82,197.83 C296.95,198.76 292.91,199.01 289.02,199.89 C268.45,204.55 256.7,223.6 261.7,244.2 C262.6,247.91 263.85,251.55 265.06,255.18 C268.64,265.95 268.04,276.5 263.46,286.83 C262.89,288.12 261.97,289.24 261.11,290.61 C260.7,289.33 260.32,288.14 259.94,286.53 Z"></path><path d="M244.5,194.43 C245.94,195.55 247.08,196.49 248.39,197.57 C246.12,200.66 243.8,203.46 241.91,206.53 C240.11,209.45 238.77,212.66 236.87,216.45 C229,202.31 215.68,199.92 201.69,197.68 C191.65,196.06 181.93,192.21 172.22,188.93 C169.42,187.99 167.12,185.58 165.45,184.44 C183.28,184.89 201.62,185.08 219.94,185.94 C228.65,186.35 236.89,189.24 244.5,194.43 Z"></path><path d="M326.96,200.48 C339.95,199.15 351.02,193.97 361.1,187.21 C361.53,187.39 361.49,187.36 361.46,187.36 C361.3,187.37 361.03,187.33 361,187.4 C355.55,200.55 343.84,205.43 331.45,208.01 C322.46,209.88 312.94,209.73 303.67,209.61 C293.73,209.47 283.98,209.27 275.2,214.88 C273.45,216 271.76,217.23 270.62,218.01 C272.68,212.1 277.57,207.67 284.08,205.77 C290.56,203.86 297.36,202.8 304.09,202.01 C311.52,201.15 319.04,201.01 326.96,200.48 Z"></path><path d="M178.63,200.93 C189.03,201.63 199.03,201.94 208.94,203.04 C217.77,204.01 225.66,207.35 230.76,215.27 C231.11,215.81 231.16,216.55 231.03,217.65 C220.92,207.87 208.59,209.31 196.43,209.98 C184,210.67 171.84,209.7 160.27,204.52 C152.31,200.96 145.96,195.63 141.4,187.77 C152.8,194.67 164.8,199.8 178.63,200.93 Z"></path><path d="M337.38,210.87 C337.5,211.57 337.6,212.62 337.14,213.02 C330.61,218.62 322.94,221.57 314.43,222.18 C310.79,222.44 307.09,222.44 303.48,222.04 C291.55,220.72 279.67,219.3 269.25,228.95 C270.27,223.14 276.57,216.37 282.85,215.1 C289.11,213.84 295.69,213.16 302.04,213.55 C313.9,214.28 325.61,214.66 337.38,210.87 Z"></path><path d="M232.44,226.25 C231.61,226.46 230.41,227.02 229.98,226.65 C222.2,220.11 213.15,220.41 203.93,221.64 C195.26,222.8 186.57,223.11 178.29,219.98 C173.32,218.1 168.77,215.11 163.6,212.39 C175.54,212.87 186.59,213.43 197.64,213.71 C202.11,213.83 206.61,213.05 211.07,213.25 C220.44,213.65 228,217.39 232.44,226.25 Z"></path><path d="M255.89,277.78 C258.46,288.81 254.7,298.56 251.09,308.16 C247.44,317.88 246.94,327.65 248.47,337.69 C247.86,338.35 247.25,339 246.64,339.65 C246.46,338.49 246.6,337.14 246.05,336.18 C239.94,325.37 239.22,314.14 243.27,302.52 C244.15,300.01 245.44,297.65 246.24,295.13 C248.95,286.67 251.51,278.16 253.04,269.19 C253.9,271.94 254.76,274.69 255.89,277.78 Z"></path><path d="M248.39,264.71 C250.45,274.14 248.36,282.57 244.49,290.7 C239.82,300.5 235.92,310.47 237.17,321.79 C233.26,315.4 231.05,308.46 232.69,301.24 C234.21,294.52 237.03,288.08 239.48,281.6 C241.97,275 244.7,268.49 247.13,262.43 C247.09,262.37 247.7,263.35 248.39,264.71 Z"></path><path d="M357.68,173.89 C362.01,171.07 366.03,168.43 370.05,165.78 C370.39,166.17 370.73,166.55 371.08,166.93 C368.68,170.58 366.65,174.55 363.78,177.78 C360.73,181.22 357.14,184.32 353.32,186.89 C349.64,189.36 345.49,191.29 341.33,192.85 C337.15,194.42 332.7,195.26 328.37,196.42 C328.1,195.88 327.83,195.35 327.57,194.82 C337.5,187.9 347.42,180.98 357.68,173.89 Z"></path><path d="M153.02,178.05 C160.07,183.72 166.81,189.24 173.45,194.69 C165.89,198.84 134.9,182.05 132.14,165.85 C138.82,169.77 145.76,173.82 153.02,178.05 Z"></path><path d="M260.61,184.62 C257.26,187.81 254.16,190.75 251.03,193.72 C247.17,189.91 243.21,186.01 238.84,181.69 C243.11,178.03 247.32,174.41 252.45,170.01 C255.03,172.76 258.7,176.47 262.02,180.46 C262.5,181.04 261.29,183.03 260.61,184.62 Z"></path></svg>
+</div>
+      <div class="relative z-10 max-w-[1440px] mx-auto flex flex-col gap-12">
+        <div data-reveal="true" class="max-w-2xl">
+          <div class="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.24em] text-[#E6C78B]">
+            <span>03</span>
+            <span class="w-10 h-px bg-[#C79C52]/60"></span>
+            <span>Garment Engineering · Every Gram Counts</span>
+          </div>
+          <h2 class="font-marcellus text-4xl md:text-6xl uppercase tracking-[0.04em] text-[#F0EAE3] mt-3">The Layers</h2>
+          <p class="text-sm text-[#D8D3CB]/80 mt-4 leading-relaxed">
+            Inspired by coachbuilt precision, every ACEN silhouette balances structural weight, breathable Egyptian cotton weaves, and tactile hardware.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div data-layer-card="sovereign" data-reveal="true" class="relative overflow-hidden border border-white/12 bg-[#1B1815] p-8 flex flex-col justify-between min-h-[280px] cursor-pointer group">
+            <div data-layer-glow="true" aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300" style="background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%), rgba(199,156,82,0.18), transparent 70%)"></div>
+            <div class="relative z-10 flex items-center justify-between text-xs uppercase tracking-[0.2em] text-[#E6C78B]">
+              <span>Layer I</span>
+              <span class="font-mono">280+ GSM</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <h3 class="font-marcellus text-2xl uppercase tracking-[0.05em] text-[#F0EAE3]">Sovereign Base</h3>
+              <p class="text-xs text-[#D8D3CB]/75 mt-2.5 leading-relaxed">Dense, high-twist Egyptian cotton jersey engineered to hold an architectural boxy shoulder line without sagging in Cairo heat.</p>
+            </div>
+          </div>
+
+          <div data-layer-card="obsidian" data-reveal="true" data-delay="90" class="relative overflow-hidden border border-white/12 bg-[#1B1815] p-8 flex flex-col justify-between min-h-[280px] cursor-pointer group">
+            <div data-layer-glow="true" aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300" style="background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%), rgba(199,156,82,0.18), transparent 70%)"></div>
+            <div class="relative z-10 flex items-center justify-between text-xs uppercase tracking-[0.2em] text-[#E6C78B]">
+              <span>Layer II</span>
+              <span class="font-mono">TOGGLE SPEC</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <h3 class="font-marcellus text-2xl uppercase tracking-[0.05em] text-[#F0EAE3]">Obsidian Structure</h3>
+              <p class="text-xs text-[#D8D3CB]/75 mt-2.5 leading-relaxed">Matte obsidian shirting with custom knotted cord-loop fastenings, clean placket geometry, and reinforced twin-needle seams.</p>
+            </div>
+          </div>
+
+          <div data-layer-card="all" data-reveal="true" data-delay="180" class="relative overflow-hidden border border-white/12 bg-[#1B1815] p-8 flex flex-col justify-between min-h-[280px] cursor-pointer group">
+            <div data-layer-glow="true" aria-hidden="true" class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300" style="background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%), rgba(199,156,82,0.18), transparent 70%)"></div>
+            <div class="relative z-10 flex items-center justify-between text-xs uppercase tracking-[0.2em] text-[#E6C78B]">
+              <span>Layer III</span>
+              <span class="font-mono">LIMITED DROP</span>
+            </div>
+            <div class="relative z-10 mt-8">
+              <h3 class="font-marcellus text-2xl uppercase tracking-[0.05em] text-[#F0EAE3]">Falcon Hallmark</h3>
+              <p class="text-xs text-[#D8D3CB]/75 mt-2.5 leading-relaxed">Every piece carries the ACEN Majestic Falcon standard — deliberate small-batch runs with transparent EGP pricing and 14-day exchange care.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHAPTER 04: ATELIER TECHNICAL ARCHIVE (INTERACTIVE TABS) ================= -->
+    <section id="archive" data-theme="dark" class="acen-chapter-dark pb-24 md:pb-32 px-5 sm:px-6 md:px-10">
+      <div class="max-w-[1440px] mx-auto border-t border-white/12 pt-16 flex flex-col gap-10">
+        <div data-reveal="true" class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-[#E6C78B]">04 · Craftsmanship Dossier</span>
+            <h2 class="font-marcellus text-3xl md:text-5xl uppercase tracking-[0.04em] text-[#F0EAE3] mt-2">Technical Specifications</h2>
+          </div>
+          <div role="tablist" aria-label="Atelier Specifications" class="flex flex-wrap gap-6 border-b border-white/10">
+            <button type="button" data-archive-tab="fabric" class="pb-3 text-xs font-bold uppercase tracking-[0.18em] text-[#F0EAE3] border-b-2 border-[#C79C52] transition-colors cursor-pointer">01 · Textile</button>
+            <button type="button" data-archive-tab="cut" class="pb-3 text-xs font-bold uppercase tracking-[0.18em] text-[#F0EAE3]/50 hover:text-[#F0EAE3] transition-colors cursor-pointer">02 · Block &amp; Cut</button>
+            <button type="button" data-archive-tab="hardware" class="pb-3 text-xs font-bold uppercase tracking-[0.18em] text-[#F0EAE3]/50 hover:text-[#F0EAE3] transition-colors cursor-pointer">03 · Hardware</button>
+          </div>
+        </div>
+
+        <div data-archive-panel="fabric" class="grid md:grid-cols-2 gap-8 items-center">
+          <div class="aspect-[16/10] overflow-hidden bg-[#1B1815] border border-white/10">
+            <img src="assets/images/IMG_3055.jpg" alt="ACEN Heavyweight Cotton Weave" class="w-full h-full object-cover" />
+          </div>
+          <div class="space-y-5">
+            <span class="text-[11px] uppercase tracking-[0.22em] text-[#E6C78B]">Long-Staple Combed Weave</span>
+            <h3 class="font-marcellus text-2xl md:text-3xl uppercase text-[#F0EAE3]">Built for Cairo Climate &amp; Longevity</h3>
+            <p class="text-sm text-[#D8D3CB]/80 leading-relaxed">
+              Locally milled from long-staple Egyptian cotton with pre-shrunk enzyme finishing. Cool against the skin while preserving crisp structure across repeated wear.
+            </p>
+            <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/10">
+              <div><span class="block font-marcellus text-2xl text-[#E6C78B]">100%</span><span class="text-[10px] uppercase tracking-[0.16em] text-[#C9B9A3]">Egyptian Cotton</span></div>
+              <div><span class="block font-marcellus text-2xl text-[#E6C78B]">0%</span><span class="text-[10px] uppercase tracking-[0.16em] text-[#C9B9A3]">Synthetic Blends</span></div>
+              <div><span class="block font-marcellus text-2xl text-[#E6C78B]">Pre-Washed</span><span class="text-[10px] uppercase tracking-[0.16em] text-[#C9B9A3]">Zero Shrinkage</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div data-archive-panel="cut" class="hidden grid md:grid-cols-2 gap-8 items-center">
+          <div class="aspect-[16/10] overflow-hidden bg-[#1B1815] border border-white/10">
+            <img src="assets/images/IMG_2972.jpg" alt="ACEN Architectural Boxy Block" class="w-full h-full object-cover object-top" />
+          </div>
+          <div class="space-y-5">
+            <span class="text-[11px] uppercase tracking-[0.22em] text-[#E6C78B]">Cairo Atelier Pattern</span>
+            <h3 class="font-marcellus text-2xl md:text-3xl uppercase text-[#F0EAE3]">Calibrated Boxy Proportion</h3>
+            <p class="text-sm text-[#D8D3CB]/80 leading-relaxed">
+              Cut with a deliberate 61–65 cm half-chest and cropped 63–67 cm torso length so the hem sits cleanly at the waist break without bunching.
+            </p>
+            <button type="button" data-open-fit-finder="true" class="inline-block py-3 px-6 border border-[#C79C52] text-[#E6C78B] text-xs font-bold uppercase tracking-[0.18em] hover:bg-[#C79C52] hover:text-[#14110F] transition-colors cursor-pointer">
+              Launch Cairo Fit Finder
+            </button>
+          </div>
+        </div>
+
+        <div data-archive-panel="hardware" class="hidden grid md:grid-cols-2 gap-8 items-center">
+          <div class="aspect-[16/10] overflow-hidden bg-[#1B1815] border border-white/10">
+            <img src="assets/images/IMG_2964.jpg" alt="Night Conquer Toggle Closure Detail" class="w-full h-full object-cover" />
+          </div>
+          <div class="space-y-5">
+            <span class="text-[11px] uppercase tracking-[0.22em] text-[#E6C78B]">Bespoke Fastenings</span>
+            <h3 class="font-marcellus text-2xl md:text-3xl uppercase text-[#F0EAE3]">Artisanal Cord &amp; Toggle Closures</h3>
+            <p class="text-sm text-[#D8D3CB]/80 leading-relaxed">
+              On the Night Conquer Shirt, traditional plastic buttons are replaced with hand-set braided cord frogs and matte tonal bar toggles for quiet visual tension.
+            </p>
+            <a href="products/knight-conquer.html" class="inline-block py-3 px-6 bg-[#F0EAE3] text-[#14110F] text-xs font-bold uppercase tracking-[0.18em] hover:bg-[#E6C78B] transition-colors">
+              Inspect Night Conquer Shirt
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHAPTER 05: PRIVATE DISPATCH SIGNUP (WARM STONE) ================= -->
+    <section data-theme="light" class="acen-chapter-stone py-20 md:py-28 px-5 sm:px-6 md:px-10 border-t border-[#B9B2A7]">
+      <div data-falcon-watermark="true" data-speed="-0.06" aria-hidden="true" class="acen-watermark acen-watermark--light left-1/2 -translate-x-1/2 top-[10%] w-[320px] md:w-[500px] aspect-[263/196]">
+  <svg viewBox="120 154 263 196" class="w-full h-full fill-current"><path d="M259.94,286.53 C260.97,275.95 257.71,267.17 251.59,259.16 C246.09,251.97 241.49,244.2 239.99,235.11 C236.54,214.03 249.94,193.91 271.89,188.15 C279.36,186.19 287.31,185.83 295.08,185.36 C307.34,184.62 319.63,184.39 331.91,183.96 C333.23,183.91 334.54,183.95 335.86,183.95 C336.08,184.38 336.31,184.81 336.53,185.24 C332.98,187.29 329.65,190.01 325.84,191.23 C317.63,193.85 309.2,195.81 300.82,197.83 C296.95,198.76 292.91,199.01 289.02,199.89 C268.45,204.55 256.7,223.6 261.7,244.2 C262.6,247.91 263.85,251.55 265.06,255.18 C268.64,265.95 268.04,276.5 263.46,286.83 C262.89,288.12 261.97,289.24 261.11,290.61 C260.7,289.33 260.32,288.14 259.94,286.53 Z"></path><path d="M244.5,194.43 C245.94,195.55 247.08,196.49 248.39,197.57 C246.12,200.66 243.8,203.46 241.91,206.53 C240.11,209.45 238.77,212.66 236.87,216.45 C229,202.31 215.68,199.92 201.69,197.68 C191.65,196.06 181.93,192.21 172.22,188.93 C169.42,187.99 167.12,185.58 165.45,184.44 C183.28,184.89 201.62,185.08 219.94,185.94 C228.65,186.35 236.89,189.24 244.5,194.43 Z"></path><path d="M326.96,200.48 C339.95,199.15 351.02,193.97 361.1,187.21 C361.53,187.39 361.49,187.36 361.46,187.36 C361.3,187.37 361.03,187.33 361,187.4 C355.55,200.55 343.84,205.43 331.45,208.01 C322.46,209.88 312.94,209.73 303.67,209.61 C293.73,209.47 283.98,209.27 275.2,214.88 C273.45,216 271.76,217.23 270.62,218.01 C272.68,212.1 277.57,207.67 284.08,205.77 C290.56,203.86 297.36,202.8 304.09,202.01 C311.52,201.15 319.04,201.01 326.96,200.48 Z"></path><path d="M178.63,200.93 C189.03,201.63 199.03,201.94 208.94,203.04 C217.77,204.01 225.66,207.35 230.76,215.27 C231.11,215.81 231.16,216.55 231.03,217.65 C220.92,207.87 208.59,209.31 196.43,209.98 C184,210.67 171.84,209.7 160.27,204.52 C152.31,200.96 145.96,195.63 141.4,187.77 C152.8,194.67 164.8,199.8 178.63,200.93 Z"></path><path d="M337.38,210.87 C337.5,211.57 337.6,212.62 337.14,213.02 C330.61,218.62 322.94,221.57 314.43,222.18 C310.79,222.44 307.09,222.44 303.48,222.04 C291.55,220.72 279.67,219.3 269.25,228.95 C270.27,223.14 276.57,216.37 282.85,215.1 C289.11,213.84 295.69,213.16 302.04,213.55 C313.9,214.28 325.61,214.66 337.38,210.87 Z"></path><path d="M232.44,226.25 C231.61,226.46 230.41,227.02 229.98,226.65 C222.2,220.11 213.15,220.41 203.93,221.64 C195.26,222.8 186.57,223.11 178.29,219.98 C173.32,218.1 168.77,215.11 163.6,212.39 C175.54,212.87 186.59,213.43 197.64,213.71 C202.11,213.83 206.61,213.05 211.07,213.25 C220.44,213.65 228,217.39 232.44,226.25 Z"></path><path d="M255.89,277.78 C258.46,288.81 254.7,298.56 251.09,308.16 C247.44,317.88 246.94,327.65 248.47,337.69 C247.86,338.35 247.25,339 246.64,339.65 C246.46,338.49 246.6,337.14 246.05,336.18 C239.94,325.37 239.22,314.14 243.27,302.52 C244.15,300.01 245.44,297.65 246.24,295.13 C248.95,286.67 251.51,278.16 253.04,269.19 C253.9,271.94 254.76,274.69 255.89,277.78 Z"></path><path d="M248.39,264.71 C250.45,274.14 248.36,282.57 244.49,290.7 C239.82,300.5 235.92,310.47 237.17,321.79 C233.26,315.4 231.05,308.46 232.69,301.24 C234.21,294.52 237.03,288.08 239.48,281.6 C241.97,275 244.7,268.49 247.13,262.43 C247.09,262.37 247.7,263.35 248.39,264.71 Z"></path><path d="M357.68,173.89 C362.01,171.07 366.03,168.43 370.05,165.78 C370.39,166.17 370.73,166.55 371.08,166.93 C368.68,170.58 366.65,174.55 363.78,177.78 C360.73,181.22 357.14,184.32 353.32,186.89 C349.64,189.36 345.49,191.29 341.33,192.85 C337.15,194.42 332.7,195.26 328.37,196.42 C328.1,195.88 327.83,195.35 327.57,194.82 C337.5,187.9 347.42,180.98 357.68,173.89 Z"></path><path d="M153.02,178.05 C160.07,183.72 166.81,189.24 173.45,194.69 C165.89,198.84 134.9,182.05 132.14,165.85 C138.82,169.77 145.76,173.82 153.02,178.05 Z"></path><path d="M260.61,184.62 C257.26,187.81 254.16,190.75 251.03,193.72 C247.17,189.91 243.21,186.01 238.84,181.69 C243.11,178.03 247.32,174.41 252.45,170.01 C255.03,172.76 258.7,176.47 262.02,180.46 C262.5,181.04 261.29,183.03 260.61,184.62 Z"></path></svg>
+</div>
+      <div data-reveal="true" class="relative z-10 max-w-2xl mx-auto flex flex-col items-center text-center gap-4">
+        <span class="text-[11px] font-bold uppercase tracking-[0.24em] text-[#5A4F45]">05 · Private Dispatch</span>
+        <h2 class="font-marcellus text-3xl sm:text-4xl md:text-5xl uppercase tracking-[0.04em] text-[#1B1815] leading-tight">
+          Early Access to Drop 02
+        </h2>
+        <p class="text-xs sm:text-sm text-[#5A4F45] max-w-md leading-relaxed">
+          ACEN collections are produced in small numbered runs in Cairo. Join the atelier ledger for private release links before public launch.
+        </p>
+        <form class="mt-3 w-full max-w-lg flex flex-col items-center gap-3">
+          <div class="w-full flex flex-col sm:flex-row items-stretch gap-2 sm:gap-0">
+            <input type="email" required placeholder="Enter your email address" aria-label="Email address for drop notifications" class="flex-1 h-[52px] box-border border border-[#1B1815] bg-[#F0EAE3]/70 px-4 text-sm text-[#1B1815] placeholder:text-[#5A4F45]/70 focus:outline-none focus:ring-1 focus:ring-[#1B1815]" />
+            <button type="submit" class="h-[52px] px-8 bg-[#14110F] text-[#F0EAE3] text-xs font-bold tracking-[0.2em] uppercase hover:bg-[#3A3631] transition-colors shrink-0 cursor-pointer">
+              Request Access
+            </button>
+          </div>
+          <label class="flex items-center gap-2 text-[11px] text-[#5A4F45] tracking-wide text-left cursor-pointer select-none">
+            <input type="checkbox" required class="w-3.5 h-3.5 accent-[#14110F] cursor-pointer" />
+            <span>I confirm I am 16 or older and agree to the <a class="underline hover:text-[#1B1815]" href="policies/privacy.html">Privacy Policy</a>.</span>
+          </label>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- ================= SITE FOOTER (DARK ATELIER CHAPTER) ================= -->
+  <footer data-theme="dark" class="relative overflow-hidden w-full bg-[#181512] text-editorial-cream box-border px-6 md:px-12 pt-16 pb-8 flex flex-col gap-12 border-t border-white/10">
+    <div class="relative z-10 max-w-[1440px] w-full mx-auto grid grid-cols-2 md:grid-cols-[1.4fr_repeat(3,1fr)] gap-x-8 gap-y-10">
+      <div class="col-span-2 md:col-span-1 flex flex-col gap-4 max-w-sm">
+        <div class="flex items-center gap-3">
+          <img src="assets/logo.svg" alt="ACEN Falcon" class="w-9 h-auto" />
+          <span class="font-marcellus text-xl tracking-[0.16em]">ACEN</span>
+        </div>
+        <p class="text-[#d9cdbd] leading-relaxed text-xs uppercase tracking-[0.08em]">Cut with restraint, built to outlast the season. Cairo atelier, made for Egypt.</p>
+        <ul class="flex flex-wrap gap-x-5 gap-y-1 text-xs uppercase tracking-[0.12em] text-[#E6C78B]">
+          <li><a href="https://www.instagram.com/acen.eg/" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@acen.eg" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">TikTok</a></li>
+        </ul>
+      </div>
+      <nav aria-label="Shop" class="flex flex-col gap-3 text-xs md:text-[13px] tracking-[0.1em] uppercase leading-relaxed">
+        <span class="text-[#C9B9A3] font-bold tracking-[0.16em]">Shop</span>
+        <a class="hover:text-white transition-colors" href="index.html#products">New arrivals</a>
+        <a class="hover:text-white transition-colors" href="collections.html">Collections</a>
+        <a class="hover:text-white transition-colors" href="lookbook.html">Lookbook</a>
+        <a class="hover:text-white transition-colors" href="story.html">Our story</a>
+        <button type="button" data-open-fit-finder="true" class="text-left uppercase tracking-[0.1em] hover:text-white transition-colors cursor-pointer">Cairo Fit Finder</button>
+      </nav>
+      <nav aria-label="Help" class="flex flex-col gap-3 text-xs md:text-[13px] tracking-[0.1em] uppercase leading-relaxed">
+        <span class="text-[#C9B9A3] font-bold tracking-[0.16em]">Help</span>
+        <a class="hover:text-white transition-colors" href="policies/shipping.html">Shipping &amp; delivery</a>
+        <a class="hover:text-white transition-colors" href="policies/payment.html">Payment options</a>
+        <a class="hover:text-white transition-colors" href="policies/refund.html">Refunds &amp; exchange</a>
+        <a class="hover:text-white transition-colors" href="account.html">My account</a>
+        <a class="hover:text-white transition-colors" href="contact.html">Contact us</a>
+      </nav>
+      <nav aria-label="Legal" class="flex flex-col gap-3 text-xs md:text-[13px] tracking-[0.1em] uppercase leading-relaxed">
+        <span class="text-[#C9B9A3] font-bold tracking-[0.16em]">Legal</span>
+        <a class="hover:text-white transition-colors" href="policies/privacy.html">Privacy policy</a>
+        <a class="hover:text-white transition-colors" href="policies/terms.html">Terms of service</a>
+        <a class="hover:text-white transition-colors" href="policies/cookies.html">Cookie policy</a>
+      </nav>
+    </div>
+    
+    <div class="relative z-10 max-w-[1440px] w-full mx-auto border-t border-white/10 pt-5 text-xs text-[#C9B9A3] text-center tracking-[0.12em] uppercase">© 2026 ACEN. Cairo, Egypt. All rights reserved.</div>
+  </footer>
+
+
+  <!-- ================= FULL-SCREEN MOBILE / SIDE DESKTOP MENU DRAWER ================= -->
+  <div data-menu-drawer="true" aria-hidden="true" class="fixed inset-0 z-50 flex">
+    <div data-drawer-backdrop="true" class="fixed inset-0 bg-black/65 backdrop-blur-sm" aria-hidden="true"></div>
+    <div data-drawer-panel="true" class="relative overflow-hidden z-10 w-full sm:max-w-sm bg-[#14110F] text-[#F0EAE3] p-7 sm:p-8 flex flex-col justify-between shadow-2xl h-full border-r border-white/10">
+      <div data-falcon-watermark="true" data-speed="0" aria-hidden="true" class="acen-watermark acen-watermark--dark right-[-18%] bottom-[10%] w-[260px] aspect-[263/196]">
+  <svg viewBox="120 154 263 196" class="w-full h-full fill-current"><path d="M259.94,286.53 C260.97,275.95 257.71,267.17 251.59,259.16 C246.09,251.97 241.49,244.2 239.99,235.11 C236.54,214.03 249.94,193.91 271.89,188.15 C279.36,186.19 287.31,185.83 295.08,185.36 C307.34,184.62 319.63,184.39 331.91,183.96 C333.23,183.91 334.54,183.95 335.86,183.95 C336.08,184.38 336.31,184.81 336.53,185.24 C332.98,187.29 329.65,190.01 325.84,191.23 C317.63,193.85 309.2,195.81 300.82,197.83 C296.95,198.76 292.91,199.01 289.02,199.89 C268.45,204.55 256.7,223.6 261.7,244.2 C262.6,247.91 263.85,251.55 265.06,255.18 C268.64,265.95 268.04,276.5 263.46,286.83 C262.89,288.12 261.97,289.24 261.11,290.61 C260.7,289.33 260.32,288.14 259.94,286.53 Z"></path><path d="M244.5,194.43 C245.94,195.55 247.08,196.49 248.39,197.57 C246.12,200.66 243.8,203.46 241.91,206.53 C240.11,209.45 238.77,212.66 236.87,216.45 C229,202.31 215.68,199.92 201.69,197.68 C191.65,196.06 181.93,192.21 172.22,188.93 C169.42,187.99 167.12,185.58 165.45,184.44 C183.28,184.89 201.62,185.08 219.94,185.94 C228.65,186.35 236.89,189.24 244.5,194.43 Z"></path><path d="M326.96,200.48 C339.95,199.15 351.02,193.97 361.1,187.21 C361.53,187.39 361.49,187.36 361.46,187.36 C361.3,187.37 361.03,187.33 361,187.4 C355.55,200.55 343.84,205.43 331.45,208.01 C322.46,209.88 312.94,209.73 303.67,209.61 C293.73,209.47 283.98,209.27 275.2,214.88 C273.45,216 271.76,217.23 270.62,218.01 C272.68,212.1 277.57,207.67 284.08,205.77 C290.56,203.86 297.36,202.8 304.09,202.01 C311.52,201.15 319.04,201.01 326.96,200.48 Z"></path><path d="M178.63,200.93 C189.03,201.63 199.03,201.94 208.94,203.04 C217.77,204.01 225.66,207.35 230.76,215.27 C231.11,215.81 231.16,216.55 231.03,217.65 C220.92,207.87 208.59,209.31 196.43,209.98 C184,210.67 171.84,209.7 160.27,204.52 C152.31,200.96 145.96,195.63 141.4,187.77 C152.8,194.67 164.8,199.8 178.63,200.93 Z"></path><path d="M337.38,210.87 C337.5,211.57 337.6,212.62 337.14,213.02 C330.61,218.62 322.94,221.57 314.43,222.18 C310.79,222.44 307.09,222.44 303.48,222.04 C291.55,220.72 279.67,219.3 269.25,228.95 C270.27,223.14 276.57,216.37 282.85,215.1 C289.11,213.84 295.69,213.16 302.04,213.55 C313.9,214.28 325.61,214.66 337.38,210.87 Z"></path><path d="M232.44,226.25 C231.61,226.46 230.41,227.02 229.98,226.65 C222.2,220.11 213.15,220.41 203.93,221.64 C195.26,222.8 186.57,223.11 178.29,219.98 C173.32,218.1 168.77,215.11 163.6,212.39 C175.54,212.87 186.59,213.43 197.64,213.71 C202.11,213.83 206.61,213.05 211.07,213.25 C220.44,213.65 228,217.39 232.44,226.25 Z"></path><path d="M255.89,277.78 C258.46,288.81 254.7,298.56 251.09,308.16 C247.44,317.88 246.94,327.65 248.47,337.69 C247.86,338.35 247.25,339 246.64,339.65 C246.46,338.49 246.6,337.14 246.05,336.18 C239.94,325.37 239.22,314.14 243.27,302.52 C244.15,300.01 245.44,297.65 246.24,295.13 C248.95,286.67 251.51,278.16 253.04,269.19 C253.9,271.94 254.76,274.69 255.89,277.78 Z"></path><path d="M248.39,264.71 C250.45,274.14 248.36,282.57 244.49,290.7 C239.82,300.5 235.92,310.47 237.17,321.79 C233.26,315.4 231.05,308.46 232.69,301.24 C234.21,294.52 237.03,288.08 239.48,281.6 C241.97,275 244.7,268.49 247.13,262.43 C247.09,262.37 247.7,263.35 248.39,264.71 Z"></path><path d="M357.68,173.89 C362.01,171.07 366.03,168.43 370.05,165.78 C370.39,166.17 370.73,166.55 371.08,166.93 C368.68,170.58 366.65,174.55 363.78,177.78 C360.73,181.22 357.14,184.32 353.32,186.89 C349.64,189.36 345.49,191.29 341.33,192.85 C337.15,194.42 332.7,195.26 328.37,196.42 C328.1,195.88 327.83,195.35 327.57,194.82 C337.5,187.9 347.42,180.98 357.68,173.89 Z"></path><path d="M153.02,178.05 C160.07,183.72 166.81,189.24 173.45,194.69 C165.89,198.84 134.9,182.05 132.14,165.85 C138.82,169.77 145.76,173.82 153.02,178.05 Z"></path><path d="M260.61,184.62 C257.26,187.81 254.16,190.75 251.03,193.72 C247.17,189.91 243.21,186.01 238.84,181.69 C243.11,178.03 247.32,174.41 252.45,170.01 C255.03,172.76 258.7,176.47 262.02,180.46 C262.5,181.04 261.29,183.03 260.61,184.62 Z"></path></svg>
+</div>
+      <div class="relative z-10">
+        <div class="flex items-center justify-between pb-6 border-b border-white/10">
+          <div class="flex items-center gap-3">
+            <img src="assets/logo.svg" alt="ACEN" class="w-8 h-auto" />
+            <span class="font-marcellus text-xl tracking-[0.16em]">ACEN</span>
+          </div>
+          <button type="button" data-close-menu="true" aria-label="Close navigation" class="p-2 hover:opacity-75 transition-opacity cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+          </button>
+        </div>
+        <nav aria-label="Primary Drawer Navigation" class="mt-7 flex flex-col gap-3.5">
+          <a data-drawer-link="true" href="index.html" class="py-1 block font-marcellus text-2xl sm:text-xl uppercase tracking-[0.14em] hover:text-[#E6C78B] transition-colors">Home</a>
+          <a data-drawer-link="true" href="#products" class="py-1 block font-marcellus text-2xl sm:text-xl uppercase tracking-[0.14em] hover:text-[#E6C78B] transition-colors">New Arrivals</a>
+          <a data-drawer-link="true" href="collections.html" class="py-1 block font-marcellus text-2xl sm:text-xl uppercase tracking-[0.14em] hover:text-[#E6C78B] transition-colors">Collections</a>
+          <a data-drawer-link="true" href="#layers" class="py-1 block font-marcellus text-2xl sm:text-xl uppercase tracking-[0.14em] hover:text-[#E6C78B] transition-colors">The Layers</a>
+          <a data-drawer-link="true" href="lookbook.html" class="py-1 block font-marcellus text-2xl sm:text-xl uppercase tracking-[0.14em] hover:text-[#E6C78B] transition-colors">Lookbook</a>
+          <a data-drawer-link="true" href="story.html" class="py-1 block font-marcellus text-2xl sm:text-xl uppercase tracking-[0.14em] hover:text-[#E6C78B] transition-colors">Our Story</a>
+          <a data-drawer-link="true" href="policies/terms.html" class="py-1 block font-archivo text-sm uppercase tracking-[0.16em] text-[#C9B9A3] hover:text-white transition-colors mt-2">Terms of Service</a>
+          <a data-drawer-link="true" href="account.html" class="py-1 sm:hidden block font-archivo text-sm uppercase tracking-[0.16em] text-[#C9B9A3] hover:text-white transition-colors">Client Account</a>
+        </nav>
+      </div>
+      <div class="relative z-10 pt-6 border-t border-white/10 flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <button type="button" data-open-fit-finder="true" class="flex-1 py-2.5 px-3 border border-[#C79C52]/50 text-[#E6C78B] text-[11px] font-bold uppercase tracking-[0.16em] hover:bg-[#C79C52]/15 transition-colors cursor-pointer">Cairo Fit Finder</button>
+          <button type="button" data-toggle-motion="true" class="py-2.5 px-3 border border-white/15 text-[#F0EAE3]/80 text-[11px] uppercase tracking-[0.14em] hover:border-white/40 transition-colors cursor-pointer">Motion: On</button>
+        </div>
+        <p class="text-[11px] text-[#C9B9A3]/80 tracking-[0.16em] uppercase">Cairo Atelier · Egypt · © 2026 ACEN</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SLIDE-OUT SHOPPING BAG DRAWER ================= -->
+  <div data-cart-drawer="true" class="fixed inset-0 z-[60] pointer-events-none" aria-hidden="true">
+    <div data-cart-backdrop="true" class="absolute inset-0 bg-black transition-opacity duration-500 opacity-0"></div>
+    <div data-cart-panel="true" class="absolute right-0 top-0 h-full w-full max-w-sm bg-graphite border-l border-ash transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col translate-x-full">
+      <div class="flex items-center justify-between px-6 h-16 border-b border-ash shrink-0">
+        <span data-cart-title="true" class="font-display uppercase tracking-wide text-xl text-carbon">Your Bag</span>
+        <button type="button" aria-label="Close cart" class="p-2 text-carbon/70 hover:text-carbon transition-colors cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+      <div data-cart-body="true" class="flex-1 overflow-y-auto px-6 py-5 flex flex-col gap-5">
+        <div class="text-center mt-10">
+          <p class="text-sm text-stone/70">Your bag is empty.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= INTERACTIVE CAIRO FIT FINDER & SIZE MODAL ================= -->
+  <div data-fit-modal="true" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Cairo Fit Finder and Size Guide" class="fixed inset-0 z-[70] flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div data-close-fit-modal="true" class="fixed inset-0 bg-black/70 backdrop-blur-sm" aria-hidden="true"></div>
+    <div data-fit-dialog="true" class="relative z-10 w-full sm:max-w-lg bg-[#F0EAE3] text-[#1B1815] border border-[#B9B2A7] shadow-2xl p-6 sm:p-8 max-h-[90svh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-[#B9B2A7]">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-[0.22em] text-[#5A4F45]">Cairo Atelier Block · Drop 01</span>
+          <h2 class="font-marcellus text-2xl sm:text-3xl uppercase tracking-wide mt-1">Fit Finder &amp; Size Guide</h2>
+        </div>
+        <button type="button" data-close-fit-modal="true" aria-label="Close Fit Finder" class="p-2 hover:opacity-70 transition-opacity cursor-pointer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-5">
+        <div>
+          <div class="flex justify-between text-xs uppercase tracking-[0.14em] font-semibold mb-1.5">
+            <span>Height</span>
+            <span data-fit-height-val="true" class="tabular-nums font-bold">176 cm</span>
+          </div>
+          <input type="range" data-fit-height="true" min="155" max="200" value="176" class="w-full accent-[#14110F] cursor-pointer" />
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs uppercase tracking-[0.14em] font-semibold mb-1.5">
+            <span>Weight</span>
+            <span data-fit-weight-val="true" class="tabular-nums font-bold">74 kg</span>
+          </div>
+          <input type="range" data-fit-weight="true" min="48" max="115" value="74" class="w-full accent-[#14110F] cursor-pointer" />
+        </div>
+
+        <div>
+          <span class="block text-xs uppercase tracking-[0.14em] font-semibold mb-2">Preferred Silhouette</span>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" data-fit-drape="closer" class="py-2.5 px-2 border border-[#B9B2A7] text-[11px] font-bold uppercase tracking-[0.1em] transition-colors cursor-pointer">Closer Cut</button>
+            <button type="button" data-fit-drape="atelier" class="py-2.5 px-2 border border-[#14110F] bg-[#14110F] text-[#F0EAE3] text-[11px] font-bold uppercase tracking-[0.1em] transition-colors cursor-pointer">Atelier Boxy</button>
+            <button type="button" data-fit-drape="oversized" class="py-2.5 px-2 border border-[#B9B2A7] text-[11px] font-bold uppercase tracking-[0.1em] transition-colors cursor-pointer">Oversized</button>
+          </div>
+        </div>
+
+        <div class="bg-[#14110F] text-[#F0EAE3] p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-[10px] uppercase tracking-[0.2em] text-[#E6C78B]">Recommended ACEN Size</span>
+            <div class="flex items-baseline gap-3 mt-1">
+              <span data-fit-result-size="true" class="font-marcellus text-4xl text-[#F0EAE3]">M</span>
+              <p data-fit-result-note="true" class="text-xs text-[#D8D3CB] leading-relaxed">Half-chest 62 cm · Length 65 cm — signature Cairo Atelier shoulder drop &amp; drape.</p>
+            </div>
+          </div>
+          <button type="button" data-fit-apply="true" class="shrink-0 py-3 px-5 bg-[#C79C52] text-[#14110F] text-xs font-bold uppercase tracking-[0.16em] hover:bg-[#E6C78B] transition-colors cursor-pointer">Select Size M</button>
+        </div>
+
+        <div>
+          <span class="block text-[11px] uppercase tracking-[0.16em] font-bold text-[#5A4F45] mb-2">Flat Garment Measurements (cm)</span>
+          <table class="w-full border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[#B9B2A7] text-[#5A4F45] uppercase tracking-wider">
+                <th class="text-left py-2 pr-3">Size</th>
+                <th class="text-left py-2 pr-3">Half-Chest</th>
+                <th class="text-left py-2 pr-3">Length</th>
+                <th class="text-left py-2">Frame Guide</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-size-row="S" class="border-b border-[#B9B2A7]/60 transition-colors">
+                <td class="py-2.5 pr-3">S</td>
+                <td class="py-2.5 pr-3 tabular-nums">61 cm</td>
+                <td class="py-2.5 pr-3 tabular-nums">63 cm</td>
+                <td class="py-2.5 text-[#5A4F45]">160–173 cm</td>
+              </tr>
+              <tr data-size-row="M" class="border-b border-[#B9B2A7]/60 transition-colors">
+                <td class="py-2.5 pr-3">M</td>
+                <td class="py-2.5 pr-3 tabular-nums">62 cm</td>
+                <td class="py-2.5 pr-3 tabular-nums">65 cm</td>
+                <td class="py-2.5 text-[#5A4F45]">172–183 cm</td>
+              </tr>
+              <tr data-size-row="L" class="transition-colors">
+                <td class="py-2.5 pr-3">L</td>
+                <td class="py-2.5 pr-3 tabular-nums">65 cm</td>
+                <td class="py-2.5 pr-3 tabular-nums">67 cm</td>
+                <td class="py-2.5 text-[#5A4F45]">181–195 cm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desktop Interactive Ring Cursor -->
+  
+
+  <!-- ACEN Interactive Frontend Engine -->
+  <script src="js/main.js"></script>
+</body>
+</html>
